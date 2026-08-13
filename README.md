@@ -2,7 +2,7 @@
 
 # Hi there, I'm Madhesh 👋
 
-### Full-Stack Developer | AI & Financial Tech Engineer | Open Source Builder
+### Aspiring Full-Stack & AI Developer | Tech Fresher | Open Source Enthusiast
 
 <br/>
 
@@ -15,12 +15,13 @@
 
 ---
 
-### 💻 About Me
+### 🎓 About Me
 
-- 🚀 Software engineer focused on building modern web applications, autonomous AI systems, and quantitative trading tools.
-- ⚡ Specializing in **Python**, **JavaScript**, **Full-Stack Architecture**, and **Financial Analytics**.
-- 🛠️ Dedicated to writing clean, maintainable code with high performance.
-- 📬 Connect with me via [email](mailto:madheshrs006@gmail.com) or explore my repositories below!
+- 🚀 Enthusiastic **Software Engineering Fresher** passionate about full-stack web development, AI applications, and financial tools.
+- 💡 Strong foundation in **Python**, **JavaScript**, **Data Analytics**, and modern web technologies.
+- 🛠️ Continuously learning new tech stacks and building hands-on projects to sharpen problem-solving skills.
+- 🎯 Actively seeking entry-level software developer roles, internships, and open-source collaborations!
+- 📬 Feel free to reach out via [email](mailto:madheshrs006@gmail.com) or connect with me!
 
 ---
 
@@ -46,17 +47,17 @@
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Projects
 
 <div align="center">
 
 | Project | Description | Tech Stack | Repository |
 | :--- | :--- | :--- | :--- |
-| **🤖 Binance Trading Bot** | Automated cryptocurrency algorithmic trading system built for precision execution on Binance. | `Python` `Binance API` | [**`View Repo ➔`**](https://github.com/Madhesh0067/Binance_Trading_Bot) |
-| **💬 Madhesh AI Chatbot** | Interactive intelligent conversational AI chatbot with custom response architecture. | `Python` `JavaScript` | [**`View Repo ➔`**](https://github.com/Madhesh0067/Madhesh_AI_Chatbot) |
-| **📈 Fear & Greed Sentiment Analyzer** | Quantitative analytical engine evaluating trader performance against Bitcoin Market Sentiment metrics. | `Python` `Data Analytics` | [**`View Repo ➔`**](https://github.com/Madhesh0067/fear-greed-trader-analysis) |
-| **💳 Expense Tracker** | Personal finance logging and analytical dashboard for managing daily expenditures. | `JavaScript` `HTML/CSS` | [**`View Repo ➔`**](https://github.com/Madhesh0067/Expense-Tracker) |
-| **🎨 Portfolio** | Interactive, modern developer portfolio showcasing engineering projects and achievements. | `HTML5` `CSS3` `JS` | [**`View Repo ➔`**](https://github.com/Madhesh0067/Portfolio) |
+| **🤖 Binance Trading Bot** | Automated cryptocurrency trading script built for Binance API execution and testing. | `Python` `Binance API` | [**`View Repo ➔`**](https://github.com/Madhesh0067/Binance_Trading_Bot) |
+| **💬 Madhesh AI Chatbot** | Interactive conversational AI chatbot application. | `Python` `JavaScript` | [**`View Repo ➔`**](https://github.com/Madhesh0067/Madhesh_AI_Chatbot) |
+| **📈 Fear & Greed Sentiment Analyzer** | Data analysis project evaluating trader performance against Bitcoin Market Sentiment metrics. | `Python` `Data Analytics` | [**`View Repo ➔`**](https://github.com/Madhesh0067/fear-greed-trader-analysis) |
+| **💳 Expense Tracker** | Personal finance web application for tracking daily expenditures. | `JavaScript` `HTML/CSS` | [**`View Repo ➔`**](https://github.com/Madhesh0067/Expense-Tracker) |
+| **🎨 Portfolio** | Personal developer portfolio website showcasing projects and skills. | `HTML5` `CSS3` `JS` | [**`View Repo ➔`**](https://github.com/Madhesh0067/Portfolio) |
 
 </div>
 
@@ -78,6 +79,6 @@
 
 <div align="center">
 
-*Thanks for visiting! Feel free to star any repositories you find useful.*
+*Thanks for visiting my profile! Feel free to explore my repos.*
 
 </div>
